@@ -1,4 +1,4 @@
-"""Write the one-line excuse for the missed 9 AM call to entry.txt."""
+"""Write my one-line excuse for the missed 9 AM call into entry.txt."""
 
 import os
 from pathlib import Path
